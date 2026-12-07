@@ -95,6 +95,12 @@ Modern Python features for production code:
 - Pydantic models and settings
 - Structural pattern matching
 
+Try the dataclass equality, sorting, immutability and validation examples.
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/girijesh-ai/ai-interview-codex?entrypoint=python-oop-masterclass/examples/module_04_modern/02_dataclasses.py)
+
 ---
 
 ### Design Patterns Phase (Weeks 5-7)
